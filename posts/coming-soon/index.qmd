@@ -1,0 +1,38 @@
+---
+title: "Coming soon"
+subtitle: "Literature, fiction, and the writing mind"
+description: "A publication where literature, fiction, and the art of writing are illuminated from every angle by the mind. Read about how literature lights up the mind and how the mind shines through literature."
+author: "Igor Kan"
+date: "2025-08-07"
+categories: ["Mindlit"]
+format:
+  html:
+    toc: true
+    toc-depth: 3
+---
+
+::: {.callout-note}
+## Coming soon
+
+**Mindlit** is preparing its first issues. This page will be updated as posts are published on the [Substack publication](https://mindlit.substack.com).
+:::
+
+## About Mindlit
+
+A publication where literature, fiction, and the art of writing are illuminated from every angle by the mind. Read about how literature lights up the mind and how the mind shines through literature.
+
+## Planned themes
+
+- Literature
+- Fiction craft
+- The art of writing
+- Cognitive approaches to reading
+- Close reading
+
+## Original post
+
+The original Substack placeholder reads: *"Coming soon"*.
+
+## Revision history
+
+- v1.0.0 - 2025-08-07

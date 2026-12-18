@@ -1,0 +1,35 @@
+---
+title: "Mindlit"
+subtitle: "Literature, fiction, and the writing mind"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Mindlit
+### Literature, fiction, and the writing mind
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Mindlit](https://mindlit.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+A publication where literature, fiction, and the art of writing are illuminated from every angle by the mind. Read about how literature lights up the mind and how the mind shines through literature.
+
+## What you will find
+
+- Literature
+- Fiction craft
+- The art of writing
+- Cognitive approaches to reading
+- Close reading
